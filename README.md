@@ -1,6 +1,6 @@
 # EGYmotor
 
-A web application for car services in Egypt. Users can create an account, request a technician for their car, attach a photo of the problem, track their requests, and pay for the service — while an admin manages users, requests, feedback, and payments from a dashboard.
+A web application for car services in Egypt, built solo as a college project. Users can create an account, request a technician for their car, attach a photo of the problem, track their requests, and pay for the service — while an admin manages users, requests, feedback, and payments from a dashboard.
 
 ## Features
 
