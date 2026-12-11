@@ -47,4 +47,4 @@ EGYmotor/
 
 ## Author
 
-**Mohamed Samy** — [github.com/mohamed-samy7](https://github.com/mohamed-samy7)
+**Mohamed Samy** — [github.com/mhmd-samy](https://github.com/mhmd-samy)
